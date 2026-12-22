@@ -61,7 +61,7 @@ The paper retracts five specific claims from v0.6 and earlier that did not survi
 
 ## Reproduction code
 
-**[Windstorm-Labs/nesc-recipe](https://github.com/Windstorm-Labs/nesc-recipe)** — `lattice_1d_modular.py` and `lattice_3d_modular.py`, the Paper 13 modular-Hamiltonian (Δ*K*) lattice scripts, shipped for cross-dimensional context. They do not by themselves reproduce Paper 15's Tables 1–4.
+**[Windstorm-Labs/nesc-recipe](https://github.com/Windstorm-Labs/nesc-recipe)** — `paper15_tables.py` reproduces Tables 1, 2 and 4. `lattice_1d_modular.py` and `lattice_3d_modular.py`, the Paper 13 modular-Hamiltonian (Δ*K*) lattice scripts, are shipped for cross-dimensional context and do not by themselves reproduce Paper 15's tables.
 
 ## In the Series
 
